@@ -1,0 +1,14 @@
+CAIN-42 · RSI-RESID-3
+Copyright 2026 FIRME AI CORPORATION
+
+This repository distributes the RSI-RESID-3 evidence package, the RESID-4 and
+RESID-5 development pilots, and their offline verifiers under the Apache License,
+Version 2.0 (see LICENSE).
+
+No result in this repository constitutes proof of AGI, Level E, or third-order
+recursive self-improvement. External replications: 0. The primary confirmatory
+verdict is H1 FAIL / H2 PASS (bounded).
+
+The RFC-3161 timestamp was obtained after the confirmatory run; the preregistration
+file predates the run, but the external timestamp does not prove ordering. This
+limitation is disclosed in the report and publication log.
