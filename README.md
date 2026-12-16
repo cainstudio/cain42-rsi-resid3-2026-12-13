@@ -2,7 +2,7 @@
 
 **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-**External replications: 0 · Model calls: 0 · Confirmatory verdict: `H1_FAIL_H2_PASS_BOUNDED`**
+**External verification of this repository: open · Model calls: 0 · Confirmatory verdict: `H1_FAIL_H2_PASS_BOUNDED`**
 
 This package is the complete, offline-inspectable record of **RSI-RESID-3** (FIRME AI
 CORPORATION), plus two follow-up development pilots (RESID-4, RESID-5) that are explicitly
@@ -182,3 +182,6 @@ pilots/RESID-5/                    multi-anchor lifting pilot (REFUSED)
 - Public evidence index: <https://github.com/cainstudio/cain-42-master-evidence>
 
 **Status remains:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
